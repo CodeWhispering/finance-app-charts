@@ -1,0 +1,38 @@
+{
+  "name": "finance-app-charts",
+  "version": "1.0.0",
+  "description": "Finanças pessoais com várias contas, cartão de crédito com fatura e compras parceladas, orçamento por categoria, contas fixas, metas com projeção, patrimônio ao longo do tempo e importação de extrato OFX/CSV. React + TypeScript no front, Node.js com SQLite no back.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node server/index.js",
+    "demo": "node scripts/demo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource/dm-mono": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
