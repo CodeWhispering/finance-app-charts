@@ -2,7 +2,7 @@
 
 # Finanças pessoais com cartão, metas e patrimônio
 
-[![Testes](https://github.com/NullVulp/finance-app-charts/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/finance-app-charts/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/finance-app-charts/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/finance-app-charts/actions/workflows/testes.yml)
 
 App de finanças pessoais para quem tem mais de uma conta e usa cartão de crédito. O que ele faz:
 
@@ -140,9 +140,9 @@ São 32 testes:
 
 Quatro projetos de finanças, cada um para um público:
 
-- [#17 Dashboard financeiro](https://github.com/NullVulp/financial-dashboard): pessoa física, pelo extrato: importa OFX/CSV do banco e categoriza por regras.
-- [#37 API financeira](https://github.com/NullVulp/finance-api): empresa, pelo caixa: contas a pagar e a receber, juros, fluxo projetado e conciliação.
-- [#65 Controle de despesas empresariais](https://github.com/NullVulp/expense-tracker): empresa, pelas despesas da equipe: comprovantes, política, aprovação e reembolso.
+- [#17 Dashboard financeiro](https://github.com/CodeWhispering/financial-dashboard): pessoa física, pelo extrato: importa OFX/CSV do banco e categoriza por regras.
+- [#37 API financeira](https://github.com/CodeWhispering/finance-api): empresa, pelo caixa: contas a pagar e a receber, juros, fluxo projetado e conciliação.
+- [#65 Controle de despesas empresariais](https://github.com/CodeWhispering/expense-tracker): empresa, pelas despesas da equipe: comprovantes, política, aprovação e reembolso.
 - **#93 Finanças pessoais com cartão, metas e patrimônio (este):** pessoa física, pelo planejamento: cartão com fatura, orçamento, metas e patrimônio.
 
 ## Revisão de segurança

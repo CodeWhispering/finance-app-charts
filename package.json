@@ -4,7 +4,7 @@
   "description": "Finanças pessoais com várias contas, cartão de crédito com fatura e compras parceladas, orçamento por categoria, contas fixas, metas com projeção, patrimônio ao longo do tempo e importação de extrato OFX/CSV. React + TypeScript no front, Node.js com SQLite no back.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",
